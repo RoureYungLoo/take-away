@@ -2,6 +2,15 @@
 
 Take away is a project based Spring Boot technology.
 
+# 技术选型
+
+- Java 17
+- MySQL 8
+- Spring 6.2.18
+- Spring Boot 3.5.14
+- MyBatis 3.5.19
+
+
 # SQL
 
 1. address_book
