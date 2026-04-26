@@ -17,6 +17,7 @@
     <properties>
         <java.version>17</java.version>
         <mybatis-version>3.0.5</mybatis-version>
+        <page-helper.version>2.1.1</page-helper.version>
     </properties>
     <dependencies>
         <dependency>
@@ -68,6 +69,11 @@
                 <artifactId>mybatis-spring-boot-starter-test</artifactId>
                 <version>${mybatis-version}</version>
                 <scope>test</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.github.pagehelper</groupId>
+                <artifactId>pagehelper-spring-boot-starter</artifactId>
+                <version>${page-helper.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
